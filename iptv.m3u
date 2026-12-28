@@ -1,228 +1,228 @@
 #EXTM3U LIST IPTV edited by bxsd
 
-#EXTINF:0 tvg-logo="https://i.postimg.cc/F1nZ7403/VTV1.png",VTV1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/VTV1.png",VTV1
 udp://@225.1.2.249:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/t15dyQX4/VTV2.png",VTV2
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/VTV2.png",VTV2
 udp://@225.1.2.13:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/7bc3qNyC/VTV3.png",VTV3
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/VTV3.png",VTV3
 udp://@225.1.2.247:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/8jGLm7cp/VTV4.png",VTV4
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/VTV4.png",VTV4
 udp://@225.1.2.20:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/xJ8m2Xxt/VTV5.png",VTV5
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/VTV5.png",VTV5
 udp://@225.1.1.131:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/tYQsrvj2/VTV6.png",VTV6
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/VTV6.png",VTV6
 udp://@225.1.2.154:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/xXgq10zj/VTV7.png",VTV7
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/VTV7.png",VTV7
 udp://@225.1.2.96:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/y3F84BKC/VTV8.png",VTV8
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/VTV8.png",VTV8
 udp://@225.1.2.166:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/SnQN5wtB/VTV9.png",VTV9
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/VTV9.png",VTV9
 udp://@225.1.1.128:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/tnH9zfxF/VTV10.png",VTV10
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/VTV10.png",VTV10
 udp://@225.1.2.245:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/UIGZw0y.png",QPVN
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/QPVN.png",QPVN
 udp://@225.1.2.217:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/eGkFbAh.png",ANTV HD
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/ANTV_HD.png",ANTV HD
 udp://@225.1.2.169:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/EI0mJRf.png",HTV5
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTV5.png",HTV5
 udp://@225.1.2.189:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV_VietnamToday.png",Vietnam Today
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Vietnam_Today.png",Vietnam Today
 udp://@225.1.2.190:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/hvL15x02/Hanoi-TV1.png",Hà Nội 1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Ha_Noi_1.png",Hà Nội 1
 udp://@225.1.2.186:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/KEMSBD3.png",HTV1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTV1.png",HTV1
 udp://@225.1.1.180:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/2npoF3Q.png",HTV2
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTV2.png",HTV2
 udp://@225.1.1.193:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/TCoIsVF.png",HTV3
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTV3.png",HTV3
 udp://@225.1.1.178:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/BcCA0x2.png",HTV4
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTV4.png",HTV4
 udp://@225.1.1.177:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/n2PEK28.png",HTV7
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTV7.png",HTV7
 udp://@225.1.1.192:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/6GSN524.png",HTV9
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTV9.png",HTV9
 udp://@225.1.1.190:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/ikaiET3.png",HTV Thể Thao
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTV_The_Thao.png",HTV Thể Thao
 udp://@225.1.1.165:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/ZHVkEIC.png",HTVC Ca Nhạc
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/htvc_canhac.png",HTVC Ca Nhạc
 udp://@225.1.1.185:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/mDemDFL.png",HTVC Du Lịch và Cuộc Sống
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTVC_Du_Lich_va_Cuoc_Song.png",HTVC Du Lịch và Cuộc Sống
 udp://@225.1.1.166:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/Al6xJme.png",HTVC Gia Đình
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTVC_Gia_Dinh.png",HTVC Gia Đình
 udp://@225.1.1.170:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/P0wqvmu.png",HTVC Phim
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTVC_Phim.png",HTVC Phim
 udp://@225.1.1.184:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/FxzpvHI.png",HTVC Phụ Nữ
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTVC_Phu_Nu.png",HTVC Phụ Nữ
 udp://@225.1.1.171:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/KtMeo6q.png",HTVC Thuần Việt
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTVC_Thuan_Viet.png",HTVC Thuần Việt
 udp://@225.1.1.186:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/Tkjs3C5.png",HTVC+
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HTVC_plus.png",HTVC+
 udp://@225.1.1.181:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/sctv6.png",SCTV6
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/SCTV6.png",SCTV6
 udp://@225.1.1.188:30120
-#EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/LOGO_FPT_Play.png",FPT GTCT
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/LOGO_FPT_Play.png",FPT GTCT
 udp://@225.1.1.2:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/RUJmK5D.png",Cao Bằng
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Cao_Bang.png",Cao Bằng
 udp://@225.1.1.102:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/Vd0P0rx.png",Lào Cai
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Lao_Cai.png",Lào Cai
 udp://@225.1.1.119:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/n02cvKQ.png",Lai Châu
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Lai_Chau.png",Lai Châu
 udp://@225.1.2.36:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/3JnLC20C/Snews.png",Sơn La
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Son_La.png",Sơn La
 udp://@225.1.1.98:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/hMDRDxN.png",Điện Biên
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Dien_Bien.png",Điện Biên
 udp://@225.1.1.74:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/Pfq3ix9.png",Tuyên Quang
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Tuyen_Quang.png",Tuyên Quang
 udp://@225.1.2.188:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/LXuRwJY.png",Phú Thọ
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Phu_Tho.png",Phú Thọ
 udp://@225.1.2.165:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/P3pbab8.png",Thái Nguyên
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Thai_Nguyen.png",Thái Nguyên
 udp://@225.1.2.179:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/BjpqCL1S/BNTV.png",Bắc Ninh
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Bac_Ninh.png",Bắc Ninh
 udp://@225.1.1.164:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/yxz02UD.png",Lạng Sơn
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Lang_Son.png",Lạng Sơn
 udp://@225.1.1.160:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/KVia0uU.png",Quảng Ninh 1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Quang_Ninh_1.png",Quảng Ninh 1
 udp://@225.1.2.181:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/AheAmMj.png",Quảng Ninh 3
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Quang_Ninh_3.png",Quảng Ninh 3
 udp://@225.1.2.180:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/iq9JLb9.png",Hải Phòng
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Hai_Phong.png",Hải Phòng
 udp://@225.1.1.44:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/fakTCLE.png",Hưng Yên
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Hung_Yen.png",Hưng Yên
 udp://@225.1.1.118:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/qHQTwJ9.png",Ninh Bình
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Ninh_Binh.png",Ninh Bình
 udp://@225.1.2.185:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/UwTCbZ5.png",Thanh Hóa
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Thanh_Hoa.png",Thanh Hóa
 udp://@225.1.2.184:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/34pk2LsV/Logo-natv-2026.png",Nghệ An
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Nghe_An.png",Nghệ An
 udp://@225.1.2.183:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/sESKlNO.png",Hà Tĩnh
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Ha_Tinh.png",Hà Tĩnh
 udp://@225.1.1.75:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/6qOelwt.png",Quảng Trị
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Quang_Tri.png",Quảng Trị
 udp://@225.1.1.117:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/bVWyWC7.png",Huế
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Hue.png",Huế
 udp://@225.1.1.161:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/HJN6GzyV/DN1.png",Đồng Nai 1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Dong_Nai_1.png",Đồng Nai 1
 udp://@225.1.1.152:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/Mf75Q8r8/DN2.png",Đồng Nai 2
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Dong_Nai_2.png",Đồng Nai 2
 udp://@225.1.1.151:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/8jwBQ42q/dnrt1.png",Đà Nẵng 1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Da_Nang_1.png",Đà Nẵng 1
 udp://@225.1.1.147:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/870Rs5Pm/dnrt2.png",Đà Nẵng 2
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Da_Nang_2.png",Đà Nẵng 2
 udp://@225.1.1.146:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/7CQqMeh.png",Đắk Lắk
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Dak_Lak.png",Đắk Lắk
 udp://@225.1.1.64:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/pdnCmw7y/QNg-TV1.png",Quảng Ngãi 1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Quang_Ngai_1.png",Quảng Ngãi 1
 udp://@225.1.2.174:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/0j90HbNC/QNg-TV2.png",Quảng Ngãi 2
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Quang_Ngai_2.png",Quảng Ngãi 2
 udp://@225.1.1.36:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/f35Jkqv6/LD1.png",Lâm Đồng 1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Lam_Dong_1.png",Lâm Đồng 1
 udp://@225.1.2.177:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/n99zRFfP/LD2.png",Lâm Đồng 2
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Lam_Dong_2.png",Lâm Đồng 2
 udp://@225.1.1.124:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/2qn7JYr6/KH.png",Khánh Hòa
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Khanh_Hoa.png",Khánh Hòa
 udp://@225.1.1.133:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/14vcbJhC/KH1.png",Khánh Hòa 1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Khanh_Hoa_1.png",Khánh Hòa 1
 udp://@225.1.2.178:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/grHBjV9t/Gialai.png",Gia Lai
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Gia_Lai.png",Gia Lai
 udp://@225.1.1.145:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/HJN6GzyV/DN1.png",Đồng Nai 1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Dong_Nai_1.png",Đồng Nai 1
 udp://@225.1.1.152:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/Mf75Q8r8/DN2.png",Đồng Nai 2
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Dong_Nai_2.png",Đồng Nai 2
 udp://@225.1.1.151:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/q3fjpYc.png",Vĩnh Long 1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Vinh_Long_1.png",Vĩnh Long 1
 udp://@225.1.1.155:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/zGv54Ed.png",Vĩnh Long 2
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Vinh_Long_2.png",Vĩnh Long 2
 udp://@225.1.1.154:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/44c1Yoz.png",Vĩnh Long 3
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Vinh_Long_3.png",Vĩnh Long 3
 udp://@225.1.1.235:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/JWDsJxB.png",Vĩnh Long 4
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Vinh_Long_4.png",Vĩnh Long 4
 udp://@225.1.2.25:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/hSdSUqx.png",Vĩnh Long 5
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Vinh_Long_5.png",Vĩnh Long 5
 udp://@225.1.2.172:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/F5OhQVa.png",Cần Thơ 1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Can_Tho_1.png",Cần Thơ 1
 udp://@225.1.1.132:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/HqV3frO.png",Cần Thơ 2
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Can_Tho_2.png",Cần Thơ 2
 udp://@225.1.1.157:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/7FA1I1d.png",Cần Thơ 3
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Can_Tho_3.png",Cần Thơ 3
 udp://@225.1.1.159:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/HFm3hbC.png",Tây Ninh
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Tay_Ninh.png",Tây Ninh
 udp://@225.1.1.162:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/TqAz7ET.png",Đồng Tháp 1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Dong_Thap_1.png",Đồng Tháp 1
 udp://@225.1.1.163:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/mgp6RAU.png",An Giang 1
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/An_Giang_1.png",An Giang 1
 udp://@225.1.2.182:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/efrauLr.png",An Giang 2
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/An_Giang_2.png",An Giang 2
 udp://@225.1.2.173:30120
-#EXTINF:0 tvg-logo="https://i.imgur.com/ZKV1ok2.png",Cà Mau
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Ca_Mau.png",Cà Mau
 udp://@225.1.1.104:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/CnffRWV7/VTV5-TNB.png",VTV5 Tây Nam Bộ
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/VTV5_Tay_Nam_Bo.png",VTV5 Tây Nam Bộ
 udp://@225.1.2.236:30120
-#EXTINF:0 tvg-logo="https://i.postimg.cc/PPYwTsyr/VTV5-TN.png",VTV5 Tây Nguyên
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/VTV5_Tay_Nguyen.png",VTV5 Tây Nguyên
 udp://@225.1.1.108:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/abc-au.png",ABC Australia
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/ABC_Australia.png",ABC Australia
 udp://@225.1.2.21:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/asian-food-network-hk.png",Asian Food Network
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Asian_Food_Network.png",Asian Food Network
 udp://@225.1.1.198:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/animal-planet-int.png",Animal Planet
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Animal_Planet.png",Animal Planet
 udp://@225.1.1.231:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/arirang-int.png",Arirang
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Arirang.png",Arirang
 udp://@225.1.1.201:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/axn-hk.png",AXN
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/AXN.png",AXN
 udp://@225.1.2.225:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/baby-first-tv-us.png",Baby First
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Baby_First.png",Baby First
 udp://@225.1.1.136:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-cbeebies-uk.png",BBC CBeebies
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/BBC_CBeebies.png",BBC CBeebies
 udp://@225.1.1.134:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/bbc-earth-au.png",BBC Earth
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/BBC_Earth.png",BBC Earth
 udp://@225.1.2.24:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/bbc-lifestyle-hk.png",BBC Lifestyle
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/BBC_Lifestyle.png",BBC Lifestyle
 udp://@225.1.2.52:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/bbc-world-news-int.png",BBC World News
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/BBC_World_News.png",BBC World News
 udp://@225.1.2.74:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/boomerang-au.png",Boomerang
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Boomerang.png",Boomerang
 udp://@225.1.1.138:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bloomberg-television-us.png",Bloomberg
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Bloomberg.png",Bloomberg
 udp://@225.1.2.91:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cartoon-network-int.png",Cartoon Network
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Cartoon_Network.png",Cartoon Network
 udp://@225.1.2.231:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-asia/cinema-world-asi.png",Cinema World
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Cinema_World.png",Cinema World
 udp://@225.1.1.142:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cinemax-us.png",Cinemax
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Cinemax.png",Cinemax
 udp://@225.1.2.86:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnbc-us.png",CNBC
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/CNBC.png",CNBC
 udp://@225.1.1.227:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-us.png",CNN
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/CNN.png",CNN
 udp://@225.1.1.242:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cna-int.png",Channel News Asia
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Channel_News_Asia.png",Channel News Asia
 udp://@225.1.1.202:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/da-vinci-hk.png",Da Vinci
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Da_Vinci.png",Da Vinci
 udp://@225.1.1.197:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/discovery-asia-hk.png",Discovery Asia
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Discovery_Asia.png",Discovery Asia
 udp://@225.1.2.223:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-channel-us.png",Discovery Channel
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Discovery_Channel.png",Discovery Channel
 udp://@225.1.1.238:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/dreamworks-tv-int.png",DreamWorks
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/DreamWorks.png",DreamWorks
 udp://@225.1.1.136:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/dw-int.png",DW
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/DW.png",DW
 udp://@225.1.1.46:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/fashion-tv-int.png",Fashion TV
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Fashion_TV.png",Fashion TV
 udp://@225.1.2.227:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/france-24-int.png",France 24
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/France_24.png",France 24
 udp://@225.1.2.211:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hbo-us.png",HBO
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/HBO.png",HBO
 udp://@225.1.2.233:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/kbs-world-int.png",KBS World
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/KBS_World.png",KBS World
 udp://@225.1.1.196:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-asia/kix-asi.png",KIX
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/KIX.png",KIX
 udp://@225.1.2.144:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/nhk-world-japan-int.png",NHK World
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/NHK_World.png",NHK World
 udp://@225.1.1.47:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/outdoor-channel-us.png",Outdoor Channel
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Outdoor_Channel.png",Outdoor Channel
 udp://@225.1.2.215:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tlc-int.png",TLC
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/TLC.png",TLC
 udp://@225.1.1.236:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tv5-monde-int.png",TV5Monde
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/TV5Monde.png",TV5Monde
 udp://@225.1.1.200:30120
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/warner-tv-hk.png",Warner TV
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/kingchibihkgit/iptvmx/refs/heads/main/logos/Warner_TV.png",Warner TV
 udp://@225.1.1.139:30120
